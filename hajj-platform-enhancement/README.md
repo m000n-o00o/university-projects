@@ -1,7 +1,7 @@
 # Hajj Platform Enhancement
 
 **Course:** Introduction to Software Engineering (SE120) · Group project (4 members)
-**My part:** use case descriptions, the UML sequence diagram, the test cases, and the UI design of the prototype screens
+**My part:** a part in every phase, the UI design of the prototype screens, the final report and the presentation
 
 How can the Hajj management platform give field staff and pilgrims accurate, live data without making the app harder to use? Over four phases we took one problem from proposal to a tested, clickable prototype.
 
@@ -46,10 +46,13 @@ Two paths in one app: field staff (sign in, home, profile with role switching, l
 </p>
 
 ## My part
-- **Use case descriptions (Phase 2):** UC-01 Request Assistance (pilgrim) and UC-02 Update Field Staff (administrator), each with preconditions, main flow, alternative flows or extensions, and postconditions.
-- **UML sequence diagram (Phase 3):** how a pilgrim's help request moves from Nafath sign-in through the app and database to the nearest field staff, and to the operations center when no staff is available. [View the diagram](diagrams/sequence-diagram.png)
-- **Test cases (Phase 4):** five tests, each tied to a functional requirement.
-- **Interface design:** UX/UI work on the prototype screens, with a government-style look and an English / Arabic option.
+- **Phase 1, proposal:** the problem context and the target users.
+- **Phase 2, requirements:** the use case descriptions for UC-01 Request Assistance (pilgrim) and UC-02 Update Field Staff (administrator), each with preconditions, main flow, alternative flows or extensions, and postconditions.
+- **Phase 3, design:** the UML sequence diagram for how a pilgrim's help request moves from Nafath sign-in through the app and database to the nearest field staff, and to the operations center when no staff is available. [View the diagram](diagrams/sequence-diagram.png)
+- **Phase 4, testing:** five test cases, each tied to a functional requirement.
+- **Prototype UI:** UX/UI work on the prototype screens, with a government-style look and an English / Arabic option.
+- **Final report:** brought the four phases together into one report.
+- **Presentation:** built the project presentation.
 
 | Test | Checks | Requirement | Result |
 |---|---|---|---|
