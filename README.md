@@ -6,6 +6,7 @@ Selected Data Science projects from my university coursework. Each folder holds 
 |---|---|---|---|
 | [Mars Curiosity Image Classification](mars-curiosity-classification) | Data Modeling (DS3122) | Python, TensorFlow/Keras, scikit-learn | Transfer Learning and MLP |
 | [Saudi Arabia in Global Esports](saudi-esports-dataviz) | Data Visualization (DS3302) | Tableau, Flourish | Network graph, final dashboard and story |
+| [Hajj Platform Enhancement](hajj-platform-enhancement) | Introduction to Software Engineering (SE120) | Figma, UML | Use case descriptions, sequence diagram, test cases, prototype UI |
 
 ---
 
@@ -22,6 +23,13 @@ Where does Saudi Arabia stand in global esports, and what drives its earnings? A
 - **My part:** a network graph of the clubs and games at Esports World Cup 2025 (62 nodes, 119 links, data from Liquipedia), and building the final Tableau dashboard and story from the team's charts.
 - **Interactive network:** [View on Flourish](https://public.flourish.studio/visualisation/31005818/)
 - **Files:** Tableau workbook (.twbx), design notes.
+
+## Hajj Platform Enhancement
+A software engineering project taken from proposal to a tested prototype: real-time sensor sync, one login session for all field staff roles, and a simpler interface for elderly pilgrims, as an enhancement to the existing Hajj platform.
+
+- **My part:** the two use case descriptions, the UML sequence diagram for a pilgrim's help request, the five test cases (all passed), and the UI design of the prototype screens.
+- **Prototype:** [Open in Figma](https://www.figma.com/proto/LeRiEVb6OAOZz23UTNKEt9/hajj-app?node-id=1-157&starting-point-node-id=1%3A158&scaling=scale-down)
+- **Files:** report, presentation, prototype screens, sequence diagram.
 
 ---
 
