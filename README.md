@@ -1,28 +1,74 @@
-# University Projects
+# Hajj Platform Enhancement
 
-Selected Data Science projects from my university coursework. Each folder holds the project files and a short summary of my part.
+**Course:** Introduction to Software Engineering (SE120) · Group project (4 members)
+**My part:** use case descriptions, the UML sequence diagram, the test cases, and the UI design of the prototype screens
 
-| Project | Course | Tools | My part |
+How can the Hajj management platform give field staff and pilgrims accurate, live data without making the app harder to use? Over four phases we took one problem from proposal to a tested, clickable prototype.
+
+## The problem
+- Sensor readings (crowd density, location) do not reach the administrative databases in real time.
+- Field staff sign out and back in several times a day to switch between accounts and update their location, so some end up entering inaccurate data just to finish.
+- The interface is hard to use for elderly, disabled and non-technical pilgrims.
+
+## The solution
+An enhancement to the existing platform, not a new system:
+
+| Goal | What it does |
+|---|---|
+| Real-time sync | Sensor readings are checked for duplicate or corrupt data, then saved automatically |
+| One session | Field staff switch between their roles without signing out |
+| Accessible UI | Large text, a limit of three main actions on the pilgrim screen, and voice guidance |
+
+## Project phases
+
+| Phase | Output |
+|---|---|
+| 1. Proposal and scope | Problem, target users, proposed solution, scope, assumptions, timeline |
+| 2. Requirements | 6 functional and 5 non-functional requirements, 3 personas, 2 use case diagrams, 2 use case descriptions |
+| 3. Design | 4-layer architecture (UI, authentication with Nafath, sync logic, central database), wireframes, UML sequence diagram |
+| 4. Prototype and testing | 7-screen high-fidelity prototype in Figma, 5 test cases (all passed), limitations, reflection |
+
+## Prototype
+[Open the clickable prototype in Figma](https://www.figma.com/proto/LeRiEVb6OAOZz23UTNKEt9/hajj-app?node-id=1-157&starting-point-node-id=1%3A158&scaling=scale-down)
+
+Two paths in one app: field staff (sign in, home, profile with role switching, live map, alerts) and pilgrims (accessible home screen and one-tap help request). The data on the screens is static sample data.
+
+<p>
+<img src="prototype/1_sign-in.png" width="160" alt="Sign in">
+<img src="prototype/2_staff-home.png" width="160" alt="Field staff home">
+<img src="prototype/3_profile.png" width="160" alt="Profile and role switching">
+<img src="prototype/4_live-map.png" width="160" alt="Live map">
+</p>
+<p>
+<img src="prototype/5_alerts.png" width="160" alt="Alerts">
+<img src="prototype/6_pilgrim-home.png" width="160" alt="Pilgrim home">
+<img src="prototype/7_help-sent.png" width="160" alt="Help confirmation">
+</p>
+
+## My part
+- **Use case descriptions (Phase 2):** UC-01 Request Assistance (pilgrim) and UC-02 Update Field Staff (administrator), each with preconditions, main flow, alternative flows or extensions, and postconditions.
+- **UML sequence diagram (Phase 3):** how a pilgrim's help request moves from Nafath sign-in through the app and database to the nearest field staff, and to the operations center when no staff is available. [View the diagram](diagrams/sequence-diagram.png)
+- **Test cases (Phase 4):** five tests, each tied to a functional requirement.
+- **Interface design:** UX/UI work on the prototype screens, with a government-style look and an English / Arabic option.
+
+| Test | Checks | Requirement | Result |
 |---|---|---|---|
-| [Mars Curiosity Image Classification](mars-curiosity-classification) | Data Modeling (DS3122) | Python, TensorFlow/Keras, scikit-learn | Transfer Learning and MLP |
-| [Saudi Arabia in Global Esports](saudi-esports-dataviz) | Data Visualization (DS3302) | Tableau, Flourish | Network graph, final dashboard and story |
+| TC-01 | Sign in detects the user's role | FR-2 | Passed |
+| TC-02 | Staff switch roles without signing out | FR-2 | Passed |
+| TC-03 | Live sync status on Home and Live Map | FR-3 | Passed |
+| TC-04 | Crowd density per zone, including a sensor with no signal | FR-1 | Passed |
+| TC-05 | A pilgrim requests help in one tap | FR-4, UC-01 | Passed |
 
----
+## Limitations
+- No administrator dashboard that shows all zones in one screen.
+- Help requests do not reach real teams, and there is no live GPS tracking or route guidance; the prototype is not connected to sensors or a database.
 
-## Mars Curiosity Image Classification
-Classifying Mars surface images from NASA's Curiosity rover into 24 classes (6,691 images, NASA JPL dataset on Zenodo). Ten experiments compared a CNN from scratch, transfer learning, classical ML and an MLP.
+## Files
+| File | Content |
+|---|---|
+| `report.pdf` | Final report covering all four phases |
+| `presentation.pdf` | Project presentation (7 slides) |
+| `prototype/` | The seven prototype screens |
+| `diagrams/sequence-diagram.png` | UML sequence diagram for UC-01 Request Assistance |
 
-- **Best model:** MobileNetV2 (fine-tuned), 71.42% test accuracy, 0.651 macro F1.
-- **My part:** transfer learning experiments (MobileNetV2 frozen and fine-tuned, VGG16) and the MLP baseline, with the reasoning behind each model choice.
-- **Files:** notebook, report, presentation.
-
-## Saudi Arabia in Global Esports
-Where does Saudi Arabia stand in global esports, and what drives its earnings? A team project combining four visualizations into one Tableau story.
-
-- **My part:** a network graph of the clubs and games at Esports World Cup 2025 (62 nodes, 119 links, data from Liquipedia), and building the final Tableau dashboard and story from the team's charts.
-- **Interactive network:** [View on Flourish](https://public.flourish.studio/visualisation/31005818/)
-- **Files:** Tableau workbook (.twbx), design notes.
-
----
-
-Group projects: team members are credited inside each project's files.
+Student IDs were removed from the report, and the sample National ID in the prototype is masked.
